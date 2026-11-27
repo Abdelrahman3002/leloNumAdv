@@ -120,6 +120,20 @@ class AudioService {
     }
   }
 
+  /// Play the spoken number audio stored under assets/audios/<number>.mp3
+  /// (files are named 0, 1, 2, ... with the .mp3 extension).
+  Future<void> playNumberAudio(int number) async {
+    if (!_sfxEnabled) return;
+    try {
+      _sfxPlayer ??= AudioPlayer();
+      await _sfxPlayer!.setVolume(_sfxVolume);
+      await _sfxPlayer!.stop();
+      await _sfxPlayer!.play(AssetSource('audios/$number.mp3'));
+    } catch (_) {
+      // SFX is non-critical
+    }
+  }
+
   Future<void> dispose() async {
     await _bgmPlayer?.dispose();
     await _sfxPlayer?.dispose();

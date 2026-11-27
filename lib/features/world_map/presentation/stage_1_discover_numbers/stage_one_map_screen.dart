@@ -232,7 +232,7 @@ class _StageOneMapScreenState extends State<StageOneMapScreen>
                     child: Text(
                       '١. أكتشف الأرقام 🔢',
                       style: TextStyle(
-                        fontSize: 22,
+                        fontSize: 35,
                         fontWeight: FontWeight.w900,
                         color: Colors.white,
                       ),
@@ -274,7 +274,6 @@ class _StageOneMapScreenState extends State<StageOneMapScreen>
 
   Widget _node(Map<String, dynamic> data, Offset center) {
     const d = 84.0;
-    const boxW = 220.0;
     final level = data['level'] as int;
     final unlocked = level <= _unlockedLevel;
     final isCurrent = level == _unlockedLevel;
@@ -327,11 +326,10 @@ class _StageOneMapScreenState extends State<StageOneMapScreen>
     }
 
     return Positioned(
-      left: center.dx - boxW / 2,
+      left: center.dx - d / 2,
       top: center.dy - d / 2,
-      width: boxW,
+      width: d,
       child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
         onTap: () => _openLevel(data),
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -348,24 +346,6 @@ class _StageOneMapScreenState extends State<StageOneMapScreen>
                   color: i < stars
                       ? const Color(0xFFFFC107)
                       : Colors.white.withValues(alpha: 0.7),
-                ),
-              ),
-            ),
-            const SizedBox(height: 4),
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-              decoration: BoxDecoration(
-                color: Colors.white.withValues(alpha: 0.92),
-                borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: const Color(0xFF8D6E63), width: 2),
-              ),
-              child: Text(
-                data['title'] as String,
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.bold,
-                  color: Color(0xFF3E2723),
                 ),
               ),
             ),

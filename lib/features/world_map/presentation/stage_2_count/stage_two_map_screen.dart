@@ -181,7 +181,7 @@ class _StageTwoMapScreenState extends State<StageTwoMapScreen>
                     child: Text(
                       '٢. هيا نعد 🍎',
                       style: TextStyle(
-                        fontSize: 22,
+                        fontSize: 35,
                         fontWeight: FontWeight.w900,
                         color: Colors.white,
                       ),

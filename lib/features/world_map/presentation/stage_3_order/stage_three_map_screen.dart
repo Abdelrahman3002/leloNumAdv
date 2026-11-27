@@ -179,9 +179,9 @@ class _StageThreeMapScreenState extends State<StageThreeMapScreen>
                   child: const Directionality(
                     textDirection: TextDirection.rtl,
                     child: Text(
-                      '٣. رتب واكتشف 🌉',
+                      '٣. رتب واكتشف',
                       style: TextStyle(
-                        fontSize: 22,
+                        fontSize: 35,
                         fontWeight: FontWeight.w900,
                         color: Colors.white,
                       ),

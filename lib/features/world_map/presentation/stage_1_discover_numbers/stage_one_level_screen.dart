@@ -88,6 +88,12 @@ class _StageOneLevelScreenState extends State<StageOneLevelScreen>
     } catch (_) {}
   }
 
+  void _sayNumber(int n) {
+    try {
+      AudioService.instance.playNumberAudio(n);
+    } catch (_) {}
+  }
+
   void _prepareStep() {
     final set = <int>{_target};
     while (set.length < 3) {
@@ -99,7 +105,7 @@ class _StageOneLevelScreenState extends State<StageOneLevelScreen>
     _locked = false;
     _discovery = true;
     _speech = 'هذا هو الرقم $_word! المسه لتسمعه 🔊';
-    _play('num_$_target.mp3');
+     _sayNumber(_target);
   }
 
   void _startTest() {
@@ -108,7 +114,7 @@ class _StageOneLevelScreenState extends State<StageOneLevelScreen>
       _discovery = false;
       _speech = 'استمع جيداً ثم اختر الرقم ($_word)';
     });
-    _play('num_$_target.mp3');
+      _sayNumber(_target);
   }
 
   void _onChoice(int v) {
@@ -320,7 +326,7 @@ class _StageOneLevelScreenState extends State<StageOneLevelScreen>
             if (!_discovery) ...[
               const SizedBox(width: 10),
               GestureDetector(
-                onTap: () => _play('num_$_target.mp3'),
+                onTap: () =>  _sayNumber(_target),
                 child: Container(
                   width: 40,
                   height: 40,
@@ -396,7 +402,7 @@ class _StageOneLevelScreenState extends State<StageOneLevelScreen>
     return GestureDetector(
       onTap: () {
         HapticFeedback.lightImpact();
-        _play('num_$_target.mp3');
+         _sayNumber(_target);
         setState(() => _tapCount++);
       },
       child: TweenAnimationBuilder<double>(
