@@ -154,11 +154,11 @@ class _StageOneMapScreenState extends State<StageOneMapScreen>
                                 Positioned.fill(
                                   child: CustomPaint(painter: _PathPainter(pts)),
                                 ),
-                                _decor('🌳', const Alignment(0.95, -0.6), 56, size),
-                                _decor('🍎', const Alignment(0.2, -0.8), 40, size),
-                                _decor('🌳', const Alignment(-0.95, -0.7), 60, size),
-                                _decor('🍄', const Alignment(0.6, 0.9), 34, size),
-                                _decor('🦊', const Alignment(-0.2, -0.6), 44, size),
+                                _decor('🌳', const Alignment(0.90, -0.6), 80, size),
+                                _decor('🍎', const Alignment(0.2, -0.8), 60, size),
+                                _decor('🌳', const Alignment(-0.95, -0.7), 80, size),
+                                _decor('🍄', const Alignment(0.6, 0.8), 60, size),
+                                _decor('🦊', const Alignment(-0.2, -0.6), 60, size),
                                 for (var i = 0; i < _levels.length; i++)
                                   _node(_levels[i], pts[i]),
                               ],

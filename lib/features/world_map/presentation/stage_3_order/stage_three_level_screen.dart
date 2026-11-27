@@ -308,7 +308,7 @@ class _StageThreeLevelScreenState extends State<StageThreeLevelScreen>
           _desc ? 'رتّب الأرقام تنازلياً ⬇️' : 'رتّب الأرقام تصاعدياً ⬆️',
           textAlign: TextAlign.center,
           style: const TextStyle(
-            fontSize: 22,
+            fontSize: 35,
             fontWeight: FontWeight.w800,
             color: Colors.white,
           ),
@@ -327,15 +327,15 @@ class _StageThreeLevelScreenState extends State<StageThreeLevelScreen>
             child: child,
           ),
           child: Container(
-            width: 60,
-            height: 60,
+            width: 75,
+            height: 75,
             alignment: Alignment.center,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
               color: Colors.white,
               border: Border.all(color: const Color(0xFF8D6E63), width: 3),
             ),
-            child: const Text('🐿️', style: TextStyle(fontSize: 34)),
+            child: const Text('🐿️', style: TextStyle(fontSize: 40)),
           ),
         ),
         const SizedBox(width: 10),
@@ -355,7 +355,7 @@ class _StageThreeLevelScreenState extends State<StageThreeLevelScreen>
               child: Text(
                 _speech,
                 style: const TextStyle(
-                  fontSize: 15,
+                  fontSize: 25,
                   fontWeight: FontWeight.w700,
                   color: Color(0xFF4E342E),
                 ),
@@ -402,21 +402,21 @@ class _StageThreeLevelScreenState extends State<StageThreeLevelScreen>
                     children: [
                       // Banks + walking squirrel
                       SizedBox(
-                        height: 62,
+                        height: 85,
                         child: Stack(
                           children: [
                             const Align(
                               alignment: Alignment(-1, 0),
                               child: Padding(
                                 padding: EdgeInsets.symmetric(horizontal: 8),
-                                child: Text('🌲', style: TextStyle(fontSize: 40)),
+                                child: Text('🌲', style: TextStyle(fontSize: 60)),
                               ),
                             ),
                             const Align(
                               alignment: Alignment(1, 0),
                               child: Padding(
                                 padding: EdgeInsets.symmetric(horizontal: 8),
-                                child: Text('🌰', style: TextStyle(fontSize: 38)),
+                                child: Text('🌰', style: TextStyle(fontSize: 60)),
                               ),
                             ),
                             AnimatedAlign(
@@ -428,7 +428,7 @@ class _StageThreeLevelScreenState extends State<StageThreeLevelScreen>
                                   ? const Alignment(0.82, 0)
                                   : const Alignment(-0.82, 0),
                               child: const Text('🐿️',
-                                  style: TextStyle(fontSize: 44)),
+                                  style: TextStyle(fontSize: 60)),
                             ),
                           ],
                         ),

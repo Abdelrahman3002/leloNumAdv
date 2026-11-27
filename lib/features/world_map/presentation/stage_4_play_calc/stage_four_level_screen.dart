@@ -439,7 +439,7 @@ class _StageFourLevelScreenState extends State<StageFourLevelScreen>
             Text(
               hint,
               style: const TextStyle(
-                fontSize: 14,
+                fontSize: 30,
                 fontWeight: FontWeight.w700,
                 color: Colors.white70,
               ),
@@ -457,7 +457,7 @@ class _StageFourLevelScreenState extends State<StageFourLevelScreen>
               ),
             ),
             if (support != null)
-              Text(support, style: const TextStyle(fontSize: 16)),
+              Text(support, style: const TextStyle(fontSize: 25)),
           ],
         ),
       ),
@@ -474,15 +474,15 @@ class _StageFourLevelScreenState extends State<StageFourLevelScreen>
             child: child,
           ),
           child: Container(
-            width: 58,
-            height: 58,
+            width: 70,
+            height: 70,
             alignment: Alignment.center,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
               color: Colors.white,
               border: Border.all(color: const Color(0xFF8D6E63), width: 3),
             ),
-            child: const Text('🐻', style: TextStyle(fontSize: 34)),
+            child: const Text('🐻', style: TextStyle(fontSize: 40)),
           ),
         ),
         const SizedBox(width: 10),
@@ -502,7 +502,7 @@ class _StageFourLevelScreenState extends State<StageFourLevelScreen>
               child: Text(
                 _speech,
                 style: const TextStyle(
-                  fontSize: 15,
+                  fontSize: 30,
                   fontWeight: FontWeight.w700,
                   color: Color(0xFF4E342E),
                 ),
@@ -778,7 +778,7 @@ class _StageFourLevelScreenState extends State<StageFourLevelScreen>
             child: Text(
               '🐠 ${_ar(_x)}',
               style: const TextStyle(
-                fontSize: 24,
+                fontSize: 30,
                 fontWeight: FontWeight.w900,
                 color: Color(0xFF01579B),
               ),

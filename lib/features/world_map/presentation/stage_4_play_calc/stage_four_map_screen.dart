@@ -107,11 +107,11 @@ class _StageFourMapScreenState extends State<StageFourMapScreen>
                                   painter: _PathPainter(pts),
                                 ),
                               ),
-                              _decor('🐚', const Alignment(0.95, -0.6), 56, size),
-                              _decor('🐠', const Alignment(0.15, -0.75), 40, size),
+                              _decor('🐚', const Alignment(0.90, -0.6), 60, size),
+                              _decor('🐠', const Alignment(0.15, -0.75), 60, size),
                               _decor('🦀', const Alignment(-0.95, -0.7), 60, size),
-                              _decor('🐙', const Alignment(0.6, 0.85), 34, size),
-                              _decor('🐻', const Alignment(-0.15, -0.55), 44, size),
+                              _decor('🐙', const Alignment(0.6, 0.70), 60, size),
+                              _decor('🐻', const Alignment(-0.15, -0.55), 60, size),
                               for (var i = 0; i < 5; i++)
                                 _node(i + 1, pts[i]),
                             ],
@@ -181,7 +181,7 @@ class _StageFourMapScreenState extends State<StageFourMapScreen>
                     child: Text(
                       '٤. العب واحسب 🐟',
                       style: TextStyle(
-                        fontSize: 22,
+                        fontSize: 35,
                         fontWeight: FontWeight.w900,
                         color: Colors.white,
                       ),

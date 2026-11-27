@@ -316,10 +316,10 @@ class _StageOneLevelScreenState extends State<StageOneLevelScreen>
                 text,
                 textAlign: TextAlign.center,
                 style: const TextStyle(
-                  fontSize: 30,
+                  fontSize: 40,
                   fontWeight: FontWeight.w900,
                   color: Colors.white,
-                  height: 1.2,
+                  height: 2,
                 ),
               ),
             ),
@@ -383,10 +383,10 @@ class _StageOneLevelScreenState extends State<StageOneLevelScreen>
               child: Text(
                 _speech,
                 style: const TextStyle(
-                  fontSize: 22,
+                  fontSize: 35,
                   fontWeight: FontWeight.w900,
                   color: Color(0xFF4E342E),
-                  height: 1.3,
+                  height: 2,
                 ),
               ),
             ),
@@ -528,7 +528,8 @@ class _StageOneLevelScreenState extends State<StageOneLevelScreen>
           child: GestureDetector(
           onTap: _startTest,
           child: Container(
-            height: 60,
+            height: 120,
+            width: 360,
             padding: const EdgeInsets.symmetric(horizontal: 40),
             alignment: Alignment.center,
             decoration: BoxDecoration(
@@ -547,12 +548,12 @@ class _StageOneLevelScreenState extends State<StageOneLevelScreen>
             child: const Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(Icons.play_arrow_rounded, color: Colors.white, size: 38),
+                Icon(Icons.play_arrow_rounded, color: Colors.white, size: 50),
                 SizedBox(width: 10),
                 Text(
                   'هيا نلعب!',
                   style: TextStyle(
-                    fontSize: 32,
+                    fontSize: 50,
                     fontWeight: FontWeight.w900,
                     color: Colors.white,
                     height: 1.2,

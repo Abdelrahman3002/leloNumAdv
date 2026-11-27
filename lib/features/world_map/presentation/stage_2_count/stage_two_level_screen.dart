@@ -328,7 +328,7 @@ class _StageTwoLevelScreenState extends State<StageTwoLevelScreen>
               'كم عدد ${_item.plural}؟ ${_item.emoji}',
               textAlign: TextAlign.center,
               style: const TextStyle(
-                fontSize: 35,
+                fontSize: 40,
                 fontWeight: FontWeight.w800,
                 color: Colors.white,
               ),
@@ -347,15 +347,15 @@ class _StageTwoLevelScreenState extends State<StageTwoLevelScreen>
                 child: child,
               ),
               child: Container(
-                width: 64,
-                height: 64,
+                width: 75,
+                height: 75,
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
                   color: Colors.white,
                   border: Border.all(color: const Color(0xFF8D6E63), width: 3),
                 ),
-                child: const Text('🦉', style: TextStyle(fontSize: 38)),
+                child: const Text('🦉', style: TextStyle(fontSize: 50)),
               ),
             ),
             const SizedBox(width: 10),
@@ -376,7 +376,7 @@ class _StageTwoLevelScreenState extends State<StageTwoLevelScreen>
                   child: Text(
                     _speech,
                     style: const TextStyle(
-                      fontSize: 22,
+                      fontSize: 35,
                       fontWeight: FontWeight.w700,
                       color: Color(0xFF4E342E),
                     ),
@@ -511,7 +511,7 @@ class _StageTwoLevelScreenState extends State<StageTwoLevelScreen>
                         style: const TextStyle(
                           color: Colors.white,
                           fontWeight: FontWeight.w900,
-                          fontSize: 22,
+                          fontSize: 23,
                         ),
                       ),
                     ),
